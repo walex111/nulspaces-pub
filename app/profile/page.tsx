@@ -20,15 +20,11 @@ const Profile = () => {
 
           <div className="font-sans text-sm leading-7 text-zinc-600 dark:text-zinc-400 space-y-4 max-w-2xl">
             <p>
-              Here, the focus is on the &ldquo;null&rdquo;—the essential, the
+              Here, the focus is on the &ldquo;null&rdquo; the essential, the
               quiet, and the unoccupied. As I shift my perspective from
               engineering software to navigating the literal systems of transit,
               these essays serve as field notes on design, power, and the
               radical act of maintaining identity in a world of defaults.
-            </p>
-
-            <p className="font-mono text-[10px] uppercase tracking-widest pt-4 text-zinc-400 dark:text-zinc-500">
-              Logistics &bull; Spatial Philosophy
             </p>
           </div>
         </div>

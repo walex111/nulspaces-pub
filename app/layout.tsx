@@ -1,5 +1,4 @@
 import "./globals.css";
-import React from "react";
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Cormorant_Garamond, Inter } from "next/font/google";
 import Header from "@/components/Header";
@@ -26,7 +25,7 @@ const inter = Inter({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#000000",
+  themeColor: "#ffffff",
   width: "device-width",
   initialScale: 1,
 };
@@ -36,33 +35,27 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-
   title: {
     default: "NULSPACES",
     template: "%s | NULSPACES by --LUN.",
   },
-
   description: "A spatial archive for intentional thought.",
-
   icons: {
     icon: [{ url: "/N_.svg", type: "image/svg+xml" }],
     apple: [{ url: "/N_.svg" }],
   },
-
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
     title: "NULSPACES",
   },
-
   openGraph: {
     type: "website",
     siteName: "NULSPACES",
     title: "NULSPACES",
     description: "A spatial archive for intentional thought.",
-    url: "https://next-mdx-blog.vercel.app",
+    url: "/",
   },
-
   twitter: {
     card: "summary_large_image",
     title: "NULSPACES",
@@ -78,15 +71,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`
-       antialiased 
-        ${ibmPlexMono.variable} 
-        ${cormorantGaramond.variable} 
-        ${inter.variable}
-      `}
+      className={`${ibmPlexMono.variable} ${cormorantGaramond.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
-      <body className="antialiased tracking-tight">
+      <body className="bg-(--bg-page,#ffffff) text-(--text-main,#18181b) antialiased tracking-tight transition-colors">
         <div className="w-full min-h-screen flex flex-col px-5 md:px-10 lg:px-20 font-serif">
           <Header />
           <main className="flex-1">{children}</main>
